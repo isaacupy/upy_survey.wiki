@@ -4,62 +4,62 @@ We will be using our personal standards, since most of us work similarly. The st
 
 **Comments**
 
-a) Comments on blocks: A brief description of the what it does, which and what types of variables it would use/receive. The comments are going to be located at the beginning of the block.
-Example:
-“ /* The following function takes the two integers a and b and finds the nearest distance between two points */
-    function pythagorean (a ,b){
-     return  sqrt(a**2 + b**2)
+a) Comments on blocks: A brief description of the what it does, which and what types of variables it would use/receive. The comments are going to be located at the beginning of the block.<br>
+Example:<br>
+“ /* The following function takes the two integers a and b and finds the nearest distance between two points */<br>
+    function pythagorean (a ,b){<br>
+     return  sqrt(a**2 + b**2)<br>
 };”
 
-b) Comments of line: Located at the right side of the same line, each commentary must have a capital letter which indicates its category: D for description , W for work in progress, V for validation, C regular commentary. 
-Example:
-“//Express pre-requirements 
-const express = require('express');
-const app = express();
-const port = 3000;”
+b) Comments of line: Located at the right side of the same line, each commentary must have a capital letter which indicates its category: D for description , W for work in progress, V for validation, C regular commentary.<br> 
+Example:<br>
+“//Express pre-requirements <br>
+const express = require('express');<br>
+const app = express();<br>
+const port = 3000;”<br>
 
 
-**Declarations**
+**Declarations**<br>
 
-a) Declaration of local variables: The variables will not have capital letters (with exceptions such as: Names of dependencies’ reserved variables), they will have significative names, blankspaces are substituted by a lower dash, no longer than twelve letters.
-Example:
-“const express = require('express');
-const app = express();
-const port = 3000;”
+a) Declaration of local variables: The variables will not have capital letters (with exceptions such as: Names of dependencies’ reserved variables), they will have significative names, blankspaces are substituted by a lower dash, no longer than twelve letters.<br>
+Example:<br>
+“const express = require('express');<br>
+const app = express();<br>
+const port = 3000;”<br>
 
-b) Declaration of class members and interfaces: each class is separated  with sections, with significative names,  mainly used on css for style and positioning. 
-Example:
-    “/*Template basico*/
-.fondo{
-  background-color: purple;
-}
-/*Template login*/
-.fcenter{
-  margin-top: 10%;
-}
-.logbox{
-  background-color: white;
-  border-radius: 5px;
-}”
+b) Declaration of class members and interfaces: each class is separated  with sections, with significative names,  mainly used on css for style and positioning. <br>
+Example:<br>
+    “/*Template basico*/<br>
+.fondo{<br>
+  background-color: purple;<br>
+}<br>
+/*Template login*/<br>
+.fcenter{<br>
+  margin-top: 10%;<br>
+}<br>
+.logbox{<br>
+  background-color: white;<br>
+  border-radius: 5px;<br>
+}”<br>
 
-**Sentences**
+**Sentences**<br>
 
-The sentences will have a standard form. 
-Example:
-“If (condition):
-    d++;
-else:
-    b++;”
+The sentences will have a standard form. <br>
+Example:<br>
+“If (condition):<br>
+    d++;<br>
+else:<br>
+    b++;”<br>
 
-**Spacing**
+**Spacing**<br>
 
 a) Blank lines: We will omit the use of blank spaces on single variables using the dash symbol between words.
-Example: 
-        “int tree-a;”
+Example: <br>
+        “int tree-a;”<br>
 
-b) Spacing Between therms: We will use a space between operators and values. 
-Example:
-        “a = b + c”
-**Coding Examples**
+b) Spacing Between therms: We will use a space between operators and values. <br>
+Example:<br>
+        “a = b + c”<br>
+**Coding Examples**<br>
 
    ![Code Example](https://cdn.discordapp.com/attachments/502102037216100362/502860071928070154/asd.jpg)
