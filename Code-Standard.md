@@ -42,7 +42,7 @@ Example:
   border-radius: 5px;
 }”
 
-** Sentences**
+**Sentences**
 
 The sentences will have a standard form. 
 Example:
@@ -51,7 +51,7 @@ Example:
 else:
     b++;”
 
-** Spacing**
+**Spacing**
 
 a) Blank lines: We will omit the use of blank spaces on single variables using the dash symbol between words.
 Example: 
@@ -60,29 +60,30 @@ Example:
 b) Spacing Between therms: We will use a space between operators and values. 
 Example:
         “a = b + c”
-** Coding Examples**
+**Coding Examples**
     Example:
-    `<body class="fondo fcenter">
-  <div class="container" align="center">
-      <div class="col-md-4">
-        <h1 style="color:white;">Welcome<br>to<br>UPY Survey</h1>
-      </div>
-      <div class="col-md-4 logbox">
-        <div><h2>Login:</h2></div>
-        <form action="post" align="left">
-            <div class="form-group">
-              <label for="exampleInputEmail1">Institutional Email</label>
-              <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
-            </div>
-            <div class="form-group">
-              <label for="exampleInputPassword1">Password</label>
-              <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
-            </div>
-            <div class="form-group" align="center">
-              <button type="submit" class="btn-lg btn-dark">Submit</button>
-            </div>
-        </form>
-      </div>
 
-  </div>
-</body>`
+   `> <body class="fondo fcenter">`
+`>   <div class="container" align="center">`
+`>       <div class="col-md-4">`
+`>         <h1 style="color:white;">Welcome<br>to<br>UPY Survey</h1>`
+`>       </div>`
+`>       <div class="col-md-4 logbox">`
+`>         <div><h2>Login:</h2></div>`
+`>         <form action="post" align="left">`
+`>             <div class="form-group">`
+`>               <label for="exampleInputEmail1">Institutional Email</label>`
+`>               <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">`
+`>             </div>`
+`>             <div class="form-group">`
+`>               <label for="exampleInputPassword1">Password</label>`
+`>               <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">`
+`>             </div>`
+`>             <div class="form-group" align="center">`
+`>               <button type="submit" class="btn-lg btn-dark">Submit</button>`
+`>             </div>`
+`>         </form>`
+`>       </div>`
+
+`>   </div>`
+`> </body>``
