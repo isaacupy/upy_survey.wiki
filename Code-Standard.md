@@ -1,8 +1,8 @@
-**#Introduction: **
+**Introduction: **
 
 We will be using our personal standards, since most of us work similarly. The standard is going to be simple and concrete.  
 
-**## Comments**
+**Comments**
 
 a) Comments on blocks: A brief description of the what it does, which and what types of variables it would use/receive. The comments are going to be located at the beginning of the block.
 Example:
@@ -19,7 +19,7 @@ const app = express();
 const port = 3000;”
 
 
-**## Declarations**
+**Declarations**
 
 a) Declaration of local variables: The variables will not have capital letters (with exceptions such as: Names of dependencies’ reserved variables), they will have significative names, blankspaces are substituted by a lower dash, no longer than twelve letters.
 Example:
@@ -42,7 +42,7 @@ Example:
   border-radius: 5px;
 }”
 
-**## Sentences**
+** Sentences**
 
 The sentences will have a standard form. 
 Example:
@@ -51,18 +51,18 @@ Example:
 else:
     b++;”
 
-**## Spacing**
+** Spacing**
 
 a) Blank lines: We will omit the use of blank spaces on single variables using the dash symbol between words.
 Example: 
-        “int tree-a;” 
+        “int tree-a;”
 
 b) Spacing Between therms: We will use a space between operators and values. 
 Example:
         “a = b + c”
-**## Coding Examples**
+** Coding Examples**
     Example:
-    <body class="fondo fcenter">
+    `<body class="fondo fcenter">
   <div class="container" align="center">
       <div class="col-md-4">
         <h1 style="color:white;">Welcome<br>to<br>UPY Survey</h1>
@@ -85,4 +85,4 @@ Example:
       </div>
 
   </div>
-</body>
+</body>`
