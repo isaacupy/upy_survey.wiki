@@ -52,6 +52,7 @@ Example:
 *Sentences*
 
 The sentences will have a standard form. 
+
 Example:
 
  If (condition):
