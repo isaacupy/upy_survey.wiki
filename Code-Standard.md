@@ -61,5 +61,6 @@ b) Spacing Between therms: We will use a space between operators and values.
 Example:
         “a = b + c”
 **Coding Examples**
-    Example:
+Example:
+
    ![Code Example](https://cdn.discordapp.com/attachments/502102037216100362/502860071928070154/asd.jpg)
